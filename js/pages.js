@@ -30,7 +30,7 @@ function showView(key) {
     resizeMap();
   } else {
     viewPage.hidden = false;
-    if (key === "timeline") renderPage("Timeline of the Saga", timelineHtml());
+    if (key === "timeline") renderPage("Timeline of the saga", timelineHtml());
     else if (key === "clans") renderPage("The Clans", clansHtml());
     else if (key === "characters") renderPage("Characters", charactersHtml());
   }
@@ -44,18 +44,18 @@ function renderPage(title, html) {
 
 // ---------- Timeline ----------
 function eraOf(t) {
-  if (t < 7) return "I · The Founding of the Clans";
-  if (t < 13) return "II · The Forest Era — The Prophecies Begin";
-  if (t < 19) return "III · The Great Journey — The New Prophecy";
+  if (t < 7) return "I · The founding of the Clans";
+  if (t < 13) return "II · The forest era: The Prophecies Begin";
+  if (t < 19) return "III · The Great Journey: The New Prophecy";
   if (t < 25) return "IV · Power of Three";
-  if (t < 31) return "V · The Dark Forest War — Omen of the Stars";
+  if (t < 31) return "V · The Dark Forest war: Omen of the Stars";
   if (t < 37) return "VI · A Vision of Shadows";
   if (t < 43) return "VII · The Broken Code";
   return "VIII · A Starless Clan (present day)";
 }
 function timelineHtml() {
   const ordered = BOOKS.slice().sort((a, b) => a.timelineOrder - b.timelineOrder);
-  let html = `<p class="page-lead">Every book in the order the story happens — from the founding of the Clans to the present day. Tap any entry to read its full analysis.</p>`;
+  let html = `<p class="page-lead">Every book in the order the story happens, from the founding of the Clans to the present day. Tap a book to read its guide.</p>`;
   let era = null;
   for (const b of ordered) {
     const e = eraOf(b.timelineOrder);
@@ -71,7 +71,7 @@ function timelineHtml() {
 
 // ---------- Clans ----------
 function clansHtml() {
-  let html = `<p class="page-lead">The five warrior Clans and the great factions of the saga — their territory, temperament, values, strengths, and flaws.</p>`;
+  let html = `<p class="page-lead">The five warrior Clans and the other great factions of the saga. Each entry covers territory, character, values, strengths, and flaws.</p>`;
   for (const c of CLANS) {
     html += `<section class="clan-card" style="--accent:${c.color}">
       <h3 class="clan-name">${esc(c.name)}</h3>
@@ -99,7 +99,7 @@ function charactersHtml() {
     if (!byClan.has(ch.clan)) { byClan.set(ch.clan, []); order.push(ch.clan); }
     byClan.get(ch.clan).push(ch);
   }
-  let html = `<p class="page-lead">In-depth profiles — ratings (with the why), character arc, strengths, weaknesses, fears, study questions, a famous look-alike, and who they're most and least like. Tap a cat to open the full profile. <em>More characters are added in each update.</em></p>`;
+  let html = `<p class="page-lead">In-depth profiles of major cats. Each one has ratings with reasons, a character arc, strengths, weaknesses, fears, study questions, a famous counterpart, and the cats they are most and least like. Tap a cat to open the full profile. <em>Each update adds more characters.</em></p>`;
   for (const clan of order) {
     html += `<h3 class="char-clan">${esc(clan)}</h3><div class="char-row">`;
     for (const ch of byClan.get(clan)) {
@@ -148,10 +148,10 @@ function characterDetailHtml(ch) {
       <h3>Strengths</h3><p>${esc(ch.strengths)}</p>
       <h3>Weaknesses</h3><p>${esc(ch.weaknesses)}</p>
       <h3>Fears</h3><p>${esc(ch.fears)}</p>
-      <h3>Most like…</h3>
-      <p class="famous"><strong>A famous look-alike:</strong> ${esc(ch.famous.name)} — ${esc(ch.famous.why)}</p>
+      <h3>Most like</h3>
+      <p class="famous"><strong>A famous counterpart:</strong> ${esc(ch.famous.name)}. ${esc(ch.famous.why)}</p>
       <div class="sim-grid">${ch.mostSimilar.map(simLink).join("")}</div>
-      <h3>Least like…</h3>
+      <h3>Least like</h3>
       <div class="sim-grid">${ch.leastSimilar.map(simLink).join("")}</div>
       <h3>Study questions</h3><ol class="char-q">${questions}</ol>
       ${quotes ? `<h3>Best quotes</h3>${quotes}` : ""}

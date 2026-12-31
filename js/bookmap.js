@@ -40,7 +40,7 @@ function buildSvg() {
     viewBox: `0 0 ${W} ${H}`,
     class: "bookmap-svg",
     role: "list",
-    "aria-label": "Every Warrior Cats book in saga order; select one to read."
+    "aria-label": "Every Warrior Cats book in saga order. Select one to read."
   });
 
   // The reading thread: a path connecting consecutive nodes in saga order.
@@ -67,7 +67,7 @@ function buildSvg() {
     label.textContent = truncate(book.title, 16);
     g.appendChild(label);
     const title = el("title");
-    title.textContent = `${book.title} — ${book.arc} (saga #${SAGA_RANK[book.id]})`;
+    title.textContent = `${book.title}, ${book.arc} (saga #${SAGA_RANK[book.id]})`;
     g.appendChild(title);
 
     const open = () => { store.selectBook(book.id); close(); };
@@ -102,10 +102,10 @@ export function initBookMap() {
   overlay.className = "bookmap-overlay";
   overlay.hidden = true;
   overlay.innerHTML =
-    `<div class="bookmap-card" role="dialog" aria-modal="true" aria-label="Book Map">
-       <button class="bookmap-close" aria-label="Close book map">×</button>
-       <h2 class="bookmap-title">Saga Map — every book in chronological order</h2>
-       <p class="bookmap-sub">Follow the thread from the founding of the Clans to the present. Tap any cat-node to read that book.</p>
+    `<div class="bookmap-card" role="dialog" aria-modal="true" aria-label="Saga Map">
+       <button class="bookmap-close" aria-label="Close Saga Map">×</button>
+       <h2 class="bookmap-title">Saga Map: every book in chronological order</h2>
+       <p class="bookmap-sub">Follow the thread from the founding of the Clans to the present day. Tap any circle to read that book.</p>
        <div class="bookmap-legend-mount"></div>
        <div class="bookmap-scroll"></div>
      </div>`;

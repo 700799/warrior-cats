@@ -230,6 +230,7 @@ export function renderRelationshipGraph(container, data) {
   nodeLayer.querySelectorAll(".relgraph-node").forEach((g) => {
     const id = g.getAttribute("data-id");
     g.addEventListener("mouseenter", () => focusNode(id));
+    g.addEventListener("click", () => focusNode(id)); // tap on touch screens
     g.addEventListener("mouseleave", clearFocus);
     g.addEventListener("focus", () => focusNode(id));
     g.addEventListener("blur", clearFocus);
