@@ -85,7 +85,7 @@ function clansHtml() {
         <dt>Notable leaders</dt><dd>${esc(c.notableLeaders)}</dd>
         <dt>Role in the saga</dt><dd>${esc(c.roleInSaga)}</dd>
       </dl>
-      <p class="clan-quote">“${esc(c.quote)}”</p>
+      <p class="clan-quote">“${esc(c.quote)}”${c.quoteSource ? ` <span class="clan-quote-src">${esc(c.quoteSource)}</span>` : ""}</p>
     </section>`;
   }
   return html;
