@@ -79,7 +79,7 @@
   <header id="topbar">
     <div class="masthead">
       <h1 class="site-title">The Warriors Atlas</h1>
-      <p class="site-tagline">A study guide &amp; map of Erin Hunter's Clans.</p>
+      <p class="site-tagline">A study guide and map of Erin Hunter's Clans.</p>
     </div>
     <nav id="page-nav" class="page-nav" aria-label="Pages"></nav>
   </header>
@@ -87,9 +87,9 @@
   <!-- 3D world — its own tab (hidden until selected), so it never crowds the books -->
   <section class="map-section view" id="view-map" aria-label="3D map of the Clan territories" hidden>
     <canvas id="renderCanvas" aria-hidden="true" touch-action="none"></canvas>
-    <p class="map-hint">Tap a glowing label on the 3D map to open the books set there — or use <strong>Saga Map</strong> above for a full clickable index.</p>
+    <p class="map-hint">Tap a glowing label on the 3D map to open the books set there. For a clickable list of every book, use <strong>Saga Map</strong> above.</p>
     <p id="webgl-fallback" hidden role="status">
-      The 3D map could not load, but every book is still fully available in the Books tab.
+      The 3D map could not load. Every book is still available in the Books tab.
     </p>
   </section>
 
@@ -97,7 +97,7 @@
   <main id="content" class="view">
     <section id="pills">
       <h2 class="section-title">Browse the books</h2>
-      <nav id="arc-pills" class="arc-pills" aria-label="Filter by series arc"></nav>
+      <nav id="arc-pills" class="arc-pills" aria-label="Filter books by arc"></nav>
 
       <div class="cloud-wrap">
         <label class="visually-hidden" for="book-search">Search books by title</label>
@@ -124,19 +124,20 @@
        (visually hidden but present for search engines and AI tools). Populated
        from the book data at load; a static intro is always present. -->
   <section id="seo-index" class="visually-hidden">
-    <h2>Warrior Cats Books — Complete Study Guide and Summaries</h2>
+    <h2>Warrior Cats books: complete study guide and summaries</h2>
     <p>
       The Warriors Atlas is a free, SparkNotes-style study guide to every Warrior
-      Cats book by Erin Hunter. For each novel it provides a full plot summary,
-      themes, motifs, critical analysis, character analysis, study questions,
-      memorable quotes, a relationship map of the cats and Clans, the book's
-      placement in the saga's timeline, and comparisons to other famous books.
-      The guide covers all eight arcs — The Prophecies Begin, The New Prophecy,
-      Power of Three, Omen of the Stars, Dawn of the Clans, A Vision of Shadows,
-      The Broken Code, and A Starless Clan — as well as the Super Editions such as
-      Bluestar's Prophecy, Firestar's Quest, Yellowfang's Secret, and
-      Crookedstar's Promise. Explore the Clans — ThunderClan, ShadowClan,
-      RiverClan, WindClan, SkyClan, and StarClan — on an interactive 3D map.
+      Cats book by Erin Hunter. Each novel has a full plot summary, themes,
+      motifs, critical analysis, character analysis, study questions, memorable
+      quotes, and a relationship map of the cats and Clans. Each guide also
+      shows where the book falls in the saga's timeline and compares it to
+      other famous books. The guide covers all eight arcs: The Prophecies
+      Begin, The New Prophecy, Power of Three, Omen of the Stars, Dawn of the
+      Clans, A Vision of Shadows, The Broken Code, and A Starless Clan. It also
+      covers Super Editions such as Bluestar's Prophecy, Firestar's Quest,
+      Yellowfang's Secret, and Crookedstar's Promise. Explore ThunderClan,
+      ShadowClan, RiverClan, WindClan, SkyClan, and StarClan on an interactive
+      3D map.
     </p>
     <div id="seo-book-list"></div>
   </section>

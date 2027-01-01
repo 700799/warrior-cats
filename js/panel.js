@@ -49,12 +49,12 @@ function renderBook(book) {
 
   const hasGraph = Boolean(RELATIONSHIPS[book.id]);
   const toc = [
-    ["plot", "Plot Summary"], ["themes", "Themes"], ["motifs", "Motifs"],
-    ["critical", "Critical Analysis"], ["characters", "Character Analysis"],
-    ["questions", "Study Questions"], ["intriguing", "Most Intriguing"],
-    ["quotes", "Quote Cards"], ["timeline", "Timeline"], ["comparisons", "Comparisons"]
+    ["plot", "Plot summary"], ["themes", "Themes"], ["motifs", "Motifs"],
+    ["critical", "Critical analysis"], ["characters", "Character analysis"],
+    ["questions", "Study questions"], ["intriguing", "Most intriguing"],
+    ["quotes", "Quotes"], ["timeline", "Timeline placement"], ["comparisons", "Comparisons"]
   ];
-  if (hasGraph) toc.push(["relationships", "Relationship Map"]);
+  if (hasGraph) toc.push(["relationships", "Relationship map"]);
 
   // Official Warriors site search for this title — gives every book a working
   // outbound "Read more" link.
@@ -85,7 +85,7 @@ function renderBook(book) {
     .map(
       (q) => `<figure class="quote-card">
         <blockquote>${esc(q.quote)}</blockquote>
-        <figcaption><strong>${esc(q.speaker)}</strong>${q.context ? " — " + esc(q.context) : ""}</figcaption>
+        <figcaption><strong>${esc(q.speaker)}</strong>${q.context ? ". " + esc(q.context) : ""}</figcaption>
       </figure>`
     )
     .join("");
@@ -96,27 +96,27 @@ function renderBook(book) {
 
   const comparisons = a.comparisons
     .map(
-      (c) => `<div class="named-block"><h3>${esc(c.work)} <span class="cmp-author">— ${esc(c.author)}</span></h3><p>${esc(c.text)}</p></div>`
+      (c) => `<div class="named-block"><h3>${esc(c.work)} <span class="cmp-author">· ${esc(c.author)}</span></h3><p>${esc(c.text)}</p></div>`
     )
     .join("");
 
   return (
     `<div class="panel-meta">${meta}</div>` +
-    section("plot", "Plot Summary", paras(a.plotSummary)) +
+    section("plot", "Plot summary", paras(a.plotSummary)) +
     section("themes", "Themes", namedBlocks(a.themes)) +
     section("motifs", "Motifs", namedBlocks(a.motifs)) +
-    section("critical", "Critical Analysis", paras(a.criticalAnalysis)) +
-    section("characters", "Character Analysis", namedBlocks(a.characterAnalysis)) +
-    section("questions", "Study Questions", questions) +
-    section("intriguing", "Most Intriguing", paras(a.mostIntriguing)) +
-    section("quotes", "Quote Cards", `<div class="quote-grid">${quotes}</div>`) +
-    section("timeline", "Timeline Placement", paras(a.timelinePlacement)) +
-    section("comparisons", "Compared to Famous Books", comparisons) +
+    section("critical", "Critical analysis", paras(a.criticalAnalysis)) +
+    section("characters", "Character analysis", namedBlocks(a.characterAnalysis)) +
+    section("questions", "Study questions", questions) +
+    section("intriguing", "Most intriguing", paras(a.mostIntriguing)) +
+    section("quotes", "Quotes", `<div class="quote-grid">${quotes}</div>`) +
+    section("timeline", "Timeline placement", paras(a.timelinePlacement)) +
+    section("comparisons", "Comparisons", comparisons) +
     (hasGraph
       ? section(
           "relationships",
-          "Relationship Map",
-          `<p class="rel-caption">Cats grouped by Clan. Edge colour shows the kind of tie; hover a cat to highlight its connections.</p>
+          "Relationship map",
+          `<p class="rel-caption">Cats are grouped by Clan. Line color shows the kind of tie. Tap or hover over a cat to highlight its connections.</p>
            <div id="rel-graph-mount" class="relgraph"></div>`
         )
       : "")

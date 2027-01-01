@@ -40,7 +40,7 @@ function bookPill(book) {
 
 function renderArcBar(activeArc) {
   arcBar.innerHTML = "";
-  arcBar.appendChild(arcPill("all", "All Books", "#cbb994", activeArc === "all"));
+  arcBar.appendChild(arcPill("all", "All books", "#cbb994", activeArc === "all"));
   for (const arc of ARCS) {
     const count = BOOKS_BY_ARC[arc.key]?.length || 0;
     const label = count ? `${arc.short} (${count})` : `${arc.short} · soon`;
@@ -74,7 +74,7 @@ function renderCategory(catKey) {
   cloud.innerHTML = "";
   if (cloudHeading && cat) {
     cloudHeading.style.setProperty("--accent", cat.color);
-    cloudHeading.innerHTML = `<strong>${cat.name}</strong> — ${cat.blurb}`;
+    cloudHeading.innerHTML = `<strong>${cat.name}.</strong> ${cat.blurb}`;
   }
   if (!cat) return;
   const ol = document.createElement("ol");
@@ -120,16 +120,16 @@ function renderCloud(activeArc, query) {
     cloudHeading.style.setProperty("--accent", color);
     cloudHeading.innerHTML = query
       ? `Showing <strong>${list.length}</strong> result${list.length === 1 ? "" : "s"} for “${query}” in <strong>${arcName}</strong>`
-      : `Showing <strong>${arcName}</strong> — <strong>${list.length}</strong> book${list.length === 1 ? "" : "s"}. Tap any title to read.`;
+      : `Showing <strong>${arcName}</strong>: <strong>${list.length}</strong> book${list.length === 1 ? "" : "s"}. Tap a title to read its guide.`;
   }
 
   if (list.length === 0) {
     const note = document.createElement("p");
     note.className = "cloud-note";
     note.textContent =
-      effectiveArc !== "all"
-        ? "Full analyses for this arc are coming in a future update."
-        : "No books match your search.";
+      query
+        ? "No books match your search."
+        : "No books to show here yet. Guides for this arc are coming in a future update.";
     cloud.appendChild(note);
   } else {
     for (const book of list) cloud.appendChild(bookPill(book));

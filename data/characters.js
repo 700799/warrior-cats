@@ -11,285 +11,285 @@ export const CHARACTERS = [
   {
     id: "firestar", name: "Firestar", clan: "ThunderClan", role: "Leader",
     era: "The Prophecies Begin – Omen of the Stars",
-    tagline: "The kittypet who became the savior of the forest.",
+    tagline: "The kittypet who grows up to save the forest.",
     ratings: [
-      { label: "Power", value: 4, why: "No supernatural gift, but the fulfiller of the founding prophecy and a leader granted nine lives; his influence over the whole saga is immense." },
-      { label: "Bravery", value: 5, why: "Charges danger without hesitation — from facing Tigerstar to single combat with Scourge — and never asks of others what he won't risk himself." },
-      { label: "Strength", value: 4, why: "A formidable, agile fighter, though his edge is tactics and heart rather than raw size." },
-      { label: "Leadership", value: 5, why: "Unites four rival Clans into LionClan against BloodClan; leads by example, mercy, and trust, earning fierce devotion." },
-      { label: "Loyalty", value: 5, why: "Absolute to ThunderClan and to his friends; his loyalty to the code's spirit defines his every choice." }
+      { label: "Power", value: 4, why: "He has no supernatural gift. But he fulfills the founding prophecy and leads with nine lives, and his influence reaches across the whole saga." },
+      { label: "Bravery", value: 5, why: "He charges at danger without hesitation, from facing Tigerstar to fighting Scourge in single combat. He never asks others to risk what he won't risk himself." },
+      { label: "Strength", value: 4, why: "He is a formidable, agile fighter. His edge comes from tactics and heart, not raw size." },
+      { label: "Leadership", value: 5, why: "He unites four rival Clans into LionClan against BloodClan. He leads by example, mercy, and trust, and his cats repay him with fierce devotion." },
+      { label: "Loyalty", value: 5, why: "His loyalty to ThunderClan and to his friends is absolute. Loyalty to the spirit of the code shapes every choice he makes." }
     ],
-    arc: "Rusty the kittypet abandons comfort for the wild, proves himself against suspicion, exposes Tigerstar's treachery, and rises from apprentice to the leader who saves the forest and, ultimately, dies destroying Tigerstar's spirit in the Great Battle — completing the prophecy that 'fire will save the Clan.'",
-    strengths: "Courage, compassion, fairness, charisma, and an outsider's clarity about the Clan's flaws.",
-    weaknesses: "Idealism and trust can blind him; his openness to outsiders breeds resentment, and he can be slow to see threats close to home.",
-    fears: "Failing his Clan and proving unworthy of the trust placed in a former kittypet; losing those he loves to the violence he fights.",
+    arc: "Rusty the kittypet gives up comfort for the wild. He proves himself to cats who distrust him and exposes Tigerclaw's treachery. He rises from apprentice to the leader who saves the forest. In the Great Battle he kills Tigerstar's spirit, then dies of his wounds. His life fulfills the prophecy that \"fire alone can save our Clan.\"",
+    strengths: "Courage, compassion, fairness, and charisma. As an outsider, he also sees the Clan's flaws clearly.",
+    weaknesses: "His idealism and trust can blind him. His openness to outsiders breeds resentment, and he can be slow to see threats close to home.",
+    fears: "He fears failing his Clan and proving unworthy of the trust placed in a former kittypet. He also fears losing the cats he loves to the violence he fights.",
     studyQuestions: [
-      "Firestar's outsider origin is both his strength and the source of others' distrust. How does the saga use his kittypet past to interrogate belonging and worth?",
-      "Is Firestar's mercy ever a flaw? Consider his repeated reluctance to act on his suspicions of Tigerstar.",
-      "How does dying at the moment of victory complete Firestar's arc — and what does it cost the saga to lose its central hero?",
-      "Compare Firestar's reading of the warrior code with Hollyleaf's or Tigerstar's. What does the code mean to him?"
+      "Firestar's kittypet past gives him strength, but it also makes other cats distrust him. How does the saga use that past to ask who belongs and what makes a cat worthy?",
+      "Is Firestar's mercy ever a flaw? Consider how often he holds back from acting on his suspicions of Tigerstar.",
+      "Firestar dies at the moment of victory. How does that death complete his arc, and what does the saga lose with its central hero?",
+      "Compare how Firestar reads the warrior code with how Hollyleaf or Tigerstar reads it. What does the code mean to him?"
     ],
-    famous: { name: "Aragorn (The Lord of the Rings)", why: "A humble-seeming outsider of hidden destiny who rises, through courage and mercy rather than ambition, to unite divided peoples against a great evil and become a beloved king." },
+    famous: { name: "Aragorn (The Lord of the Rings)", why: "Aragorn seems a humble outsider, but he carries a hidden destiny. He rises through courage and mercy, not ambition. He unites divided peoples against a great evil and becomes a beloved king." },
     mostSimilar: [
-      { id: "bluestar", why: "A noble, prophecy-bound leader who sacrifices everything for the Clan." },
-      { id: "graystripe", why: "Shares his warmth, courage, and devotion to friends above all." },
-      { id: "crookedstar", why: "A tragic-noble leader who endures great loss in service of his Clan." }
+      { id: "bluestar", why: "She is also a noble leader bound to a prophecy, and she sacrifices everything for the Clan." },
+      { id: "graystripe", why: "He shares Firestar's warmth and courage, and both put devotion to friends above all." },
+      { id: "crookedstar", why: "He is another noble, tragic leader who endures great loss while serving his Clan." }
     ],
     leastSimilar: [
-      { id: "tigerstar", why: "His mirror opposite: ambition and cruelty against mercy and selflessness." },
-      { id: "mapleshade", why: "Where Firestar turns pain into protection, she turns it into vengeance." },
-      { id: "yellowfang", why: "Gruff, secretive, and burdened by hidden guilt, against Firestar's open-hearted clarity." }
+      { id: "tigerstar", why: "Tigerstar is his mirror opposite. He brings ambition and cruelty where Firestar brings mercy and selflessness." },
+      { id: "mapleshade", why: "Firestar turns pain into protection. Mapleshade turns it into vengeance." },
+      { id: "yellowfang", why: "She is gruff, secretive, and burdened by hidden guilt. Firestar is open-hearted and clear." }
     ],
     quotes: [
-      { quote: "Fire alone can save our Clan.", context: "The prophecy that names and defines him, fulfilled across his whole life." },
-      { quote: "You may have lost a battle, but you have not lost the war.", context: "His characteristic resilience and care for those he leads." }
+      { quote: "Fireheart, you are the fire who will save ThunderClan.", context: "Bluestar says this to him as she dies in A Dangerous Path, naming the prophecy that defines his life." },
+      { quote: "My warriors have only one life to lose and they are willing to give it up for their Clanmates. I'm no different. My place is beside them.", context: "Firestar answers Sandstorm in The Last Hope when she begs him not to risk his last life in battle." }
     ]
   },
   {
     id: "bluestar", name: "Bluestar", clan: "ThunderClan", role: "Leader",
     era: "Bluestar's Prophecy – A Dangerous Path",
-    tagline: "The wise, sorrow-haunted leader who gave up her kits for her Clan.",
+    tagline: "The wise, grieving leader who gives up her kits for her Clan.",
     ratings: [
-      { label: "Power", value: 4, why: "A revered leader with nine lives whose decisions shape the forest for a generation, though she wields no special gift." },
-      { label: "Bravery", value: 5, why: "Sacrifices her own kits to thwart Thistleclaw, and dies leaping into the gorge with the lead dog to save her Clan." },
-      { label: "Strength", value: 3, why: "A capable warrior in her prime, but the saga catches her aging and declining." },
-      { label: "Leadership", value: 5, why: "Guides ThunderClan with wisdom for years and recognizes Firestar's destiny — though betrayal finally erodes her judgment." },
-      { label: "Loyalty", value: 5, why: "Her every sacrifice is for ThunderClan; loyalty to her Clan outweighs even motherhood, at terrible personal cost." }
+      { label: "Power", value: 4, why: "She is a revered leader with nine lives, and her decisions shape the forest for a generation. She has no special gift." },
+      { label: "Bravery", value: 5, why: "She gives up her own kits to thwart Thistleclaw. She dies driving the lead dog of the pack over the gorge to save Fireheart and her Clan." },
+      { label: "Strength", value: 3, why: "She is a capable warrior in her prime, but the saga meets her as she ages and declines." },
+      { label: "Leadership", value: 5, why: "She guides ThunderClan wisely for years and recognizes Firestar's destiny. In the end, betrayal wears down her judgment." },
+      { label: "Loyalty", value: 5, why: "Every sacrifice she makes is for ThunderClan. Loyalty to her Clan outweighs even motherhood, and the personal cost is terrible." }
     ],
-    arc: "From an idealistic young cat scarred by the deaths of her mother and sister, Bluefur surrenders her kits to RiverClan to become deputy and block the brutal Thistleclaw, rising to a wise leadership undone at last by Tigerstar's betrayal — declining into paranoia before a final, redemptive sacrifice restores her dignity in death.",
-    strengths: "Wisdom, foresight, strategic mind, and the capacity for profound sacrifice.",
-    weaknesses: "Carries unbearable hidden grief; her trust in Tigerclaw blinds her, and betrayal shatters her faith and her mind.",
-    fears: "That her sacrifices were in vain; that StarClan has abandoned her; that she failed her Clan and her lost kits.",
+    arc: "Bluefur begins as an idealistic young cat scarred by the deaths of her mother and sister. She gives up her kits to RiverClan so she can become deputy and block the brutal Thistleclaw. She rises to lead wisely, but Tigerclaw's betrayal undoes her at last. She declines into paranoia. A final, redemptive sacrifice restores her dignity in death.",
+    strengths: "Wisdom, foresight, a strategic mind, and the capacity for profound sacrifice.",
+    weaknesses: "She carries unbearable hidden grief. Her trust in Tigerclaw blinds her, and his betrayal shatters her faith and her mind.",
+    fears: "She fears that her sacrifices were in vain and that StarClan has abandoned her. She also fears that she failed her Clan and her lost kits.",
     studyQuestions: [
-      "Bluestar gives up her kits for her Clan. Is this her greatest act of loyalty or a tragic mistake — and how does the saga want us to judge it?",
-      "How does her decline after Tigerstar's betrayal complicate the saga's vision of strong leadership?",
-      "Why is it significant that she dies in a moment of restored clarity and sacrifice?",
-      "How does knowing her backstory (Bluestar's Prophecy) change a reader's view of her choices in Into the Wild?"
+      "Bluestar gives up her kits for her Clan. Does the saga want us to judge this as her greatest act of loyalty or as a tragic mistake?",
+      "How does Bluestar's decline after Tigerclaw's betrayal complicate the saga's picture of strong leadership?",
+      "Bluestar dies in a moment of restored clarity and sacrifice. Why does that matter?",
+      "How does knowing her backstory from Bluestar's Prophecy change a reader's view of her choices in Into the Wild?"
     ],
-    famous: { name: "King Lear", why: "A once-commanding ruler whose judgment unravels after betrayal and loss, descending toward madness before a final, redemptive clarity." },
+    famous: { name: "King Lear", why: "Lear is a once-commanding ruler whose judgment unravels after betrayal and loss. He descends toward madness, then reaches a final, redemptive clarity." },
     mostSimilar: [
-      { id: "firestar", why: "A noble, prophecy-guided leader defined by sacrifice for the Clan." },
-      { id: "crookedstar", why: "A leader whose life is defined by devastating personal loss endured for duty." },
-      { id: "yellowfang", why: "Both are wise elders carrying secret grief and the weight of impossible choices." }
+      { id: "firestar", why: "He is also a noble leader guided by prophecy, and sacrifice for the Clan defines him." },
+      { id: "crookedstar", why: "He is a leader who endures devastating personal loss for duty, and that loss defines his life." },
+      { id: "yellowfang", why: "Both are wise elders who carry secret grief and the weight of impossible choices." }
     ],
     leastSimilar: [
-      { id: "tigerstar", why: "The betrayer whose treachery destroys her — ambition against sacrifice." },
-      { id: "mapleshade", why: "Both lose their kits, but Bluestar turns grief inward to duty while Mapleshade turns it to murder." },
-      { id: "graystripe", why: "His uncomplicated warmth contrasts with her burdened, secretive sorrow." }
+      { id: "tigerstar", why: "He is the betrayer whose treachery destroys her. He stands for ambition where she stands for sacrifice." },
+      { id: "mapleshade", why: "Both lose their kits. Bluestar turns her grief inward, toward duty. Mapleshade turns hers to murder." },
+      { id: "graystripe", why: "His warmth is uncomplicated. Her sorrow is heavy and secret." }
     ],
     quotes: [
-      { quote: "There is no medicine to mend a broken heart.", context: "The grief beneath her wise exterior, sharpened by her decline." }
+      { quote: "My Clan is all I have now. I will give every breath in my body to serve it.", context: "Bluefur says this to Sunstar in Bluestar's Prophecy when he names her deputy, after she has given up her kits." }
     ]
   },
   {
     id: "graystripe", name: "Graystripe", clan: "ThunderClan", role: "Deputy / Warrior",
     era: "The Prophecies Begin – The Broken Code",
-    tagline: "Firestar's loyal best friend, whose heart repeatedly defies the code.",
+    tagline: "Firestar's loyal best friend, whose heart keeps defying the code.",
     ratings: [
-      { label: "Power", value: 2, why: "An ordinary warrior with no special gift, but a beloved fixture whose steadfastness anchors the saga emotionally." },
-      { label: "Bravery", value: 4, why: "Returns to fight for ThunderClan in its darkest hours and risks exile and danger for love and friendship." },
-      { label: "Strength", value: 4, why: "A big, capable fighter, dependable in any battle line." },
-      { label: "Leadership", value: 3, why: "Serves loyally as Firestar's deputy, but follows his heart more readily than he commands others." },
-      { label: "Loyalty", value: 5, why: "Devoted utterly to Firestar and to those he loves, even when love pulls him across Clan lines." }
+      { label: "Power", value: 2, why: "He is an ordinary warrior with no special gift. But readers love him, and his steadiness is the emotional anchor of the saga." },
+      { label: "Bravery", value: 4, why: "He returns to fight for ThunderClan in its darkest hours. He risks exile and danger for love and friendship." },
+      { label: "Strength", value: 4, why: "He is a big, capable fighter, dependable in any battle line." },
+      { label: "Leadership", value: 3, why: "He serves loyally as Firestar's deputy and twice as acting leader. But he tells Firestar he does not want to be a Clan leader." },
+      { label: "Loyalty", value: 5, why: "He is utterly devoted to Firestar and to the cats he loves, even when love pulls him across Clan lines." }
     ],
-    arc: "Firestar's first friend falls for the RiverClan Silverstream and loses her in childbirth, follows his kits into RiverClan, returns to ThunderClan, and across a long life endures loss after loss — finally, as an aging elder, journeying to reunite with his kin and find where he still belongs.",
+    arc: "Graystripe is Firestar's first friend. He falls for Silverstream of RiverClan and loses her in childbirth. He follows his kits into RiverClan, then returns to ThunderClan. Across a long life he endures loss after loss. As an aging elder in Graystripe's Vow, he travels to the mountains and the old forest to find where he still belongs. He dies in The Broken Code of wounds Ashfur gives him in the Dark Forest.",
     strengths: "Warmth, humor, steadfast loyalty, and an open, loving heart.",
-    weaknesses: "Impulsive and led by his heart against the code; his loves repeatedly cost him dearly.",
-    fears: "Losing those he loves; outliving his world and his usefulness as he ages.",
+    weaknesses: "He is impulsive, and his heart leads him against the code. His loves cost him dearly, again and again.",
+    fears: "He fears losing the cats he loves. As he ages, he fears outliving his world and his usefulness.",
     studyQuestions: [
-      "Graystripe repeatedly chooses love over the warrior code. Does the saga endorse or critique his choices?",
-      "How does his long life let the saga explore aging and belonging (Graystripe's Vow)?",
-      "What does his friendship with Firestar reveal about loyalty as a value in the series?"
+      "Graystripe chooses love over the warrior code again and again. Does the saga endorse his choices or criticize them?",
+      "How does Graystripe's long life let the saga explore aging and belonging in Graystripe's Vow?",
+      "What does Graystripe's friendship with Firestar reveal about the value the series places on loyalty?"
     ],
-    famous: { name: "Samwise Gamgee (The Lord of the Rings)", why: "The steadfast, warm-hearted best friend whose unwavering loyalty and ordinary decency anchor a hero's epic journey." },
+    famous: { name: "Samwise Gamgee (The Lord of the Rings)", why: "Sam is the steadfast, warm-hearted best friend. His unwavering loyalty and ordinary decency anchor a hero's epic journey." },
     mostSimilar: [
-      { id: "firestar", why: "His closest friend; they share warmth, courage, and loyalty above all." },
-      { id: "sandstorm", why: "A dependable, loyal ThunderClan warrior of open heart and steady decency." },
-      { id: "bluestar", why: "Shares deep ThunderClan loyalty, though his heart is lighter than her burdened one." }
+      { id: "firestar", why: "Firestar is his closest friend. They share warmth, courage, and, above all, loyalty." },
+      { id: "sandstorm", why: "She is also a dependable, loyal ThunderClan warrior with an open heart and steady decency." },
+      { id: "bluestar", why: "She shares his deep loyalty to ThunderClan, though his heart is lighter than her burdened one." }
     ],
     leastSimilar: [
-      { id: "tigerstar", why: "Selfless warmth against cold ambition." },
-      { id: "mapleshade", why: "Both love across Clan lines, but Graystripe heals while she turns to vengeance." },
-      { id: "yellowfang", why: "Open and good-humored against gruff, secretive, and guilt-laden." }
+      { id: "tigerstar", why: "Graystripe is warm and selfless. Tigerstar is cold and ambitious." },
+      { id: "mapleshade", why: "Both love across Clan lines. Graystripe heals, and Mapleshade turns to vengeance." },
+      { id: "yellowfang", why: "He is open and good-humored. She is gruff, secretive, and weighed down by guilt." }
     ],
     quotes: [
-      { quote: "I have outlived so many friends and so many homes — but loyalty can find a new place to belong.", context: "His late-life reckoning with aging and belonging." }
+      { quote: "I've had a good life. I've had great friends and loyal Clanmates. I've loved and been loved. And I've had kits that I'm proud of. A warrior can't ask for more than that.", context: "Graystripe says this as he accepts his death in A Light in the Mist." }
     ]
   },
   {
     id: "sandstorm", name: "Sandstorm", clan: "ThunderClan", role: "Warrior",
     era: "The Prophecies Begin – A Vision of Shadows",
-    tagline: "Firestar's fierce, grounded mate — pragmatic conscience of ThunderClan.",
+    tagline: "Firestar's fierce, grounded mate and the practical conscience of ThunderClan.",
     ratings: [
-      { label: "Power", value: 2, why: "An ordinary warrior, but an influential one as Firestar's mate and mother of Leafpool and Squirrelflight." },
-      { label: "Bravery", value: 4, why: "Steady and fearless in battle and on the perilous quest to rebuild SkyClan." },
-      { label: "Strength", value: 4, why: "A skilled, tenacious fighter and hunter, respected across her Clan." },
-      { label: "Leadership", value: 3, why: "Not a leader by title, but a strong moral voice whose counsel steadies Firestar." },
-      { label: "Loyalty", value: 5, why: "Unwavering to ThunderClan, to Firestar, and to her daughters." }
+      { label: "Power", value: 2, why: "She is an ordinary warrior, but an influential one. She is Firestar's mate and the mother of Leafpool and Squirrelflight." },
+      { label: "Bravery", value: 4, why: "She is steady and fearless in battle and on the perilous quest to rebuild SkyClan." },
+      { label: "Strength", value: 4, why: "She is a skilled, tenacious fighter and hunter, and her whole Clan respects her." },
+      { label: "Leadership", value: 3, why: "She holds no leader's title, but she is a strong moral voice, and her counsel steadies Firestar." },
+      { label: "Loyalty", value: 5, why: "Her loyalty to ThunderClan, to Firestar, and to her daughters never wavers." }
     ],
-    arc: "Initially scornful of the kittypet Firepaw, Sandstorm grows into his fiercely loyal mate and partner, sharing the quest to restore SkyClan and helping raise the next generation of heroes, before dying — a last living link to the founding era — during A Vision of Shadows.",
-    strengths: "Pragmatism, honesty, grit, and a clear moral compass.",
-    weaknesses: "Sharp-tongued and quick to judge, especially early on; her bluntness can wound.",
-    fears: "Harm to her family and her Clan; being unable to protect those she loves.",
+    arc: "At first Sandstorm scorns the kittypet Firepaw. She grows into his fiercely loyal mate and partner. She shares the quest to restore SkyClan and helps raise the next generation of heroes. She dies of an infected wound in The Apprentice's Quest, the first book of A Vision of Shadows. She is guiding her grandson Alderpaw toward SkyClan at the time.",
+    strengths: "Practical sense, honesty, grit, and a clear moral compass.",
+    weaknesses: "She is sharp-tongued and quick to judge, especially early on. Her bluntness can wound.",
+    fears: "She fears harm to her family and her Clan. She fears being unable to protect the cats she loves.",
     studyQuestions: [
-      "How does Sandstorm's early scorn for Firepaw and later devotion chart a path from prejudice to partnership?",
-      "What role does she play as a grounded counterweight to Firestar's idealism?",
-      "Why is it significant that her death marks the passing of the founding generation?"
+      "Sandstorm scorns Firepaw early on and is later devoted to him. How does that change trace a path from prejudice to partnership?",
+      "How does Sandstorm's grounded nature balance Firestar's idealism?",
+      "Sandstorm's death marks the passing of the founding generation. Why does that matter?"
     ],
-    famous: { name: "Peggy Carter (Marvel)", why: "A tough, principled, no-nonsense partner whose grit and moral clarity make her the grounded equal of a celebrated hero." },
+    famous: { name: "Peggy Carter (Marvel)", why: "Peggy is a tough, principled, no-nonsense partner. Her grit and moral clarity make her the grounded equal of a celebrated hero." },
     mostSimilar: [
-      { id: "graystripe", why: "A loyal, dependable ThunderClan warrior of steady decency." },
-      { id: "firestar", why: "Her partner; they share courage, fairness, and devotion to the Clan." },
-      { id: "yellowfang", why: "Both are blunt, sharp-tongued she-cats whose gruffness hides deep loyalty." }
+      { id: "graystripe", why: "He is also a loyal, dependable ThunderClan warrior with steady decency." },
+      { id: "firestar", why: "He is her partner. They share courage, fairness, and devotion to the Clan." },
+      { id: "yellowfang", why: "Both are blunt, sharp-tongued she-cats, and their gruffness hides deep loyalty." }
     ],
     leastSimilar: [
-      { id: "mapleshade", why: "Grounded loyalty against consuming, destructive obsession." },
-      { id: "tigerstar", why: "Honest service against deceitful ambition." },
-      { id: "crookedstar", why: "Her pragmatic steadiness contrasts with his curse-haunted tragedy." }
+      { id: "mapleshade", why: "Sandstorm's loyalty keeps her grounded. Mapleshade's obsession consumes and destroys." },
+      { id: "tigerstar", why: "Sandstorm serves honestly. Tigerstar deceives to feed his ambition." },
+      { id: "crookedstar", why: "She is practical and steady. A curse haunts his tragic life." }
     ],
     quotes: [
-      { quote: "I didn't fall in love with a kittypet. I fell in love with the bravest warrior in the forest.", context: "Her fierce, clear-eyed devotion to Firestar." }
+      { quote: "I meant it when I said I wanted to come on this journey. But I want to share your mission. I want to understand why you need to help this Clan, and play an equal part in finding them.", context: "Sandstorm says this to Firestar in Firestar's Quest, about the journey to rebuild SkyClan." }
     ]
   },
   {
     id: "tigerstar", name: "Tigerstar", clan: "ShadowClan / Dark Forest", role: "Leader / Villain",
     era: "The Prophecies Begin – Omen of the Stars (and beyond, in death)",
-    tagline: "The saga's archetypal villain — ambition without conscience.",
+    tagline: "The saga's model villain: ambition without conscience.",
     ratings: [
-      { label: "Power", value: 5, why: "A dominant force in life and death: ShadowClan leader, near-conqueror of the forest, and the leader of the Dark Forest army that nearly destroys the Clans." },
-      { label: "Bravery", value: 4, why: "Fearless in battle, though his courage serves only himself; he never flinches from violence." },
-      { label: "Strength", value: 5, why: "Physically magnificent — one of the largest, most powerful fighters in the saga." },
-      { label: "Leadership", value: 4, why: "Commands through fear, charisma, and ruthlessness; unites Clans and the dead under him, but his rule rests on terror." },
-      { label: "Loyalty", value: 1, why: "Loyal only to his own ambition; betrays mentor, Clan, allies, and kin without hesitation." }
+      { label: "Power", value: 5, why: "He dominates in life and in death. He leads ShadowClan and nearly conquers the forest. Later he is a head of the Dark Forest army that nearly destroys the Clans." },
+      { label: "Bravery", value: 4, why: "He is fearless in battle and never flinches from violence. But his courage serves only himself." },
+      { label: "Strength", value: 5, why: "He is physically magnificent, one of the largest and most powerful fighters in the saga." },
+      { label: "Leadership", value: 4, why: "He commands through fear, charisma, and ruthlessness. He unites Clans and the dead under him, but his rule rests on terror." },
+      { label: "Loyalty", value: 1, why: "He is loyal only to his own ambition. He betrays leader, Clan, and allies without hesitation." }
     ],
-    arc: "From an ambitious warrior who murders his way toward the deputyship, to the exiled leader of ShadowClan who summons BloodClan and is killed by Scourge, to the vengeful Dark Forest spirit who orchestrates the Great Battle — Tigerstar is destroyed in the end by the very lawlessness and hatred he embodies.",
-    strengths: "Strength, cunning, charisma, patience, and an utter absence of restraint.",
-    weaknesses: "Consumed by ambition and contempt for the code; his ruthlessness isolates him and ultimately turns his own allies (and the evil he summons) against him.",
-    fears: "Powerlessness and irrelevance; being thwarted by those he deems beneath him — above all by Firestar.",
+    arc: "Tigerstar starts as an ambitious warrior who murders his way toward the deputyship. Exiled, he becomes leader of ShadowClan and summons BloodClan, and Scourge kills him. As a vengeful Dark Forest spirit, he drives the plan for the Great Battle. There Firestar kills him a second time, and he vanishes forever.",
+    strengths: "Strength, cunning, charisma, patience, and a total lack of restraint.",
+    weaknesses: "Ambition and contempt for the code consume him. His ruthlessness isolates him. In the end it turns his own allies, and the evil he summons, against him.",
+    fears: "He fears being powerless and irrelevant. He fears being thwarted by cats he considers beneath him, Firestar above all.",
     studyQuestions: [
-      "Tigerstar weaponizes the warrior code's trust to commit murder. How does the saga use him to critique blind faith in hierarchy?",
-      "Is Tigerstar given any sympathetic dimension, or is he pure villainy? Compare him with Mapleshade.",
-      "Why is it significant that Tigerstar is killed by Scourge rather than by Firestar — and how does his death by his own summoned evil function thematically?",
-      "How does Tigerstar's legacy (his sons, his name) let the saga explore whether evil is inherited?"
+      "Tigerstar uses the trust built into the warrior code to commit murder. How does the saga use him to criticize blind faith in rank?",
+      "Does the saga give Tigerstar any sympathetic side, or is he a pure villain? Compare him with Mapleshade.",
+      "Scourge, not Firestar, kills Tigerstar. What does it mean that the evil Tigerstar summoned is the thing that destroys him?",
+      "Tigerstar leaves behind his sons and his name. How does the saga use that legacy to ask whether evil is inherited?"
     ],
-    famous: { name: "Scar (The Lion King)", why: "A charismatic, ruthlessly ambitious figure who murders for power, rules through fear, and is undone by the very brutality and allies he embraces." },
+    famous: { name: "Scar (The Lion King)", why: "Scar is charismatic and ruthlessly ambitious. He murders for power and rules through fear. The brutality and the allies he embraces are what undo him." },
     mostSimilar: [
-      { id: "mapleshade", why: "A fellow Dark Forest villain whose grievance curdles into patient, murderous vengeance." },
-      { id: "crookedstar", why: "Shares raw drive and capability — but Crookedstar's is bent toward his Clan, Tigerstar's toward himself." },
-      { id: "bluestar", why: "A near-mirror in strength and ambition for leadership, divided only by conscience and selflessness." }
+      { id: "mapleshade", why: "She is a fellow Dark Forest villain. Her grievance also sours into patient, murderous vengeance." },
+      { id: "crookedstar", why: "They share raw drive and ability. Crookedstar turns his toward his Clan, and Tigerstar turns his toward himself." },
+      { id: "bluestar", why: "She nearly mirrors him in strength and in ambition to lead. Only her conscience and selflessness divide them." }
     ],
     leastSimilar: [
-      { id: "firestar", why: "His exact opposite and nemesis: mercy and selflessness against cruelty and ambition." },
-      { id: "graystripe", why: "Selfless warmth and loyalty against cold, treacherous self-interest." },
-      { id: "sandstorm", why: "Honest, grounded service against deceitful hunger for power." }
+      { id: "firestar", why: "Firestar is his exact opposite and his nemesis. He answers Tigerstar's cruelty and ambition with mercy and selflessness." },
+      { id: "graystripe", why: "Graystripe is warm, loyal, and selfless. Tigerstar is cold, treacherous, and self-interested." },
+      { id: "sandstorm", why: "Sandstorm serves honestly and stays grounded. Tigerstar deceives and hungers for power." }
     ],
     quotes: [
-      { quote: "They called me traitor and cast me out. They will learn that they only made me free to take what is mine.", context: "His self-justifying fury after exile, the engine of his villainy." }
+      { quote: "I'm going to kill you, and kill you again. As many times as it takes for you to join StarClan forever. It's time for me to lead this Clan!", context: "Tigerclaw says this to Bluestar in Forest of Secrets as he tries to murder her." }
     ]
   },
   {
     id: "yellowfang", name: "Yellowfang", clan: "ShadowClan / ThunderClan", role: "Medicine Cat",
-    era: "Yellowfang's Secret – Into the Wild (and beyond, in StarClan)",
-    tagline: "The gruff healer who bore a tyrant and helped bring him down.",
+    era: "Yellowfang's Secret – Rising Storm (and beyond, in StarClan)",
+    tagline: "The gruff healer who gives birth to a tyrant and helps bring him down.",
     ratings: [
-      { label: "Power", value: 3, why: "An empath who feels others' pain and a gifted medicine cat with a strong StarClan connection, though her gift is as much burden as power." },
-      { label: "Bravery", value: 4, why: "Endures exile, secret motherhood, and the horror of opposing her own monstrous son, Brokenstar." },
-      { label: "Strength", value: 2, why: "A healer rather than a fighter, and often elderly when the saga meets her." },
-      { label: "Leadership", value: 3, why: "Guides through wisdom and counsel rather than command; a trusted advisor to leaders." },
-      { label: "Loyalty", value: 5, why: "Gives her life's devotion to ThunderClan that took her in, and to the code, even against her own kin." }
+      { label: "Power", value: 3, why: "She is an empath who feels the pain of others, and a gifted medicine cat with a strong connection to StarClan. Her gift is as much a burden as a power." },
+      { label: "Bravery", value: 4, why: "She endures exile, secret motherhood, and the horror of opposing her own monstrous son, Brokenstar." },
+      { label: "Strength", value: 2, why: "She is a healer, not a fighter, and she is often elderly when the saga meets her." },
+      { label: "Leadership", value: 3, why: "She guides through wisdom and counsel, not command. Leaders trust her advice." },
+      { label: "Loyalty", value: 5, why: "She devotes her last seasons to ThunderClan, the Clan that took her in, and to the code, even against her own kin." }
     ],
-    arc: "Born with the burden of feeling others' pain, Yellowfang turns from warrior to medicine cat, bears the tyrant Brokenstar in a forbidden love and must give him up, then — exiled and broken — finds refuge in ThunderClan, where she helps destroy the son she could not save and serves devotedly until her death.",
+    arc: "Yellowfang is born with the burden of feeling the pain of others. She turns from warrior to medicine cat. In a forbidden love she bears the tyrant Brokenstar, and she must give him up. Exiled and broken, she finds refuge in ThunderClan. There she blinds Brokenstar in battle and later kills him with deathberries. She serves as medicine cat until she dies in the fire in Rising Storm.",
     strengths: "Empathy, wisdom, healing skill, blunt honesty, and hard-won resilience.",
-    weaknesses: "Gruff and secretive, walled off by guilt and grief; her empathic gift exhausts and isolates her.",
-    fears: "The monster she birthed; that her secrets and failures will destroy those she now protects.",
+    weaknesses: "She is gruff and secretive, walled off by guilt and grief. Her empathic gift exhausts and isolates her.",
+    fears: "She fears the monster she gave birth to. She fears that her secrets and failures will destroy the cats she now protects.",
     studyQuestions: [
-      "Yellowfang must oppose her own son. How does the saga use her to explore the limits of a parent's responsibility for a child's evil?",
-      "How does her empathic gift — feeling others' pain — shape her turn from warrior to healer?",
-      "Why is her gruff exterior important to how the original arc first presents her?"
+      "Yellowfang must oppose her own son. How does the saga use her to ask how far a parent is responsible for a child's evil?",
+      "Yellowfang feels the pain of others. How does that gift shape her turn from warrior to healer?",
+      "Why does Yellowfang's gruff exterior matter to the way the original arc first presents her?"
     ],
-    famous: { name: "Professor Snape (Harry Potter)", why: "A gruff, secretive, seemingly harsh figure carrying hidden grief and guilt, whose prickliness masks a deep, sacrificial loyalty." },
+    famous: { name: "Professor Snape (Harry Potter)", why: "Snape is gruff, secretive, and seemingly harsh, and he carries hidden grief and guilt. His prickliness masks a deep, sacrificial loyalty." },
     mostSimilar: [
-      { id: "bluestar", why: "A wise elder she-cat carrying secret grief and the weight of giving up her kits." },
-      { id: "sandstorm", why: "Both are blunt, sharp-tongued she-cats whose gruffness hides fierce loyalty." },
-      { id: "crookedstar", why: "Both are defined by loss and by a relationship with the manipulations of darkness." }
+      { id: "bluestar", why: "She is also a wise elder she-cat who carries secret grief and the weight of giving up her kits." },
+      { id: "sandstorm", why: "Both are blunt, sharp-tongued she-cats, and their gruffness hides fierce loyalty." },
+      { id: "crookedstar", why: "Loss defines them both, and both must deal with the manipulations of darkness." }
     ],
     leastSimilar: [
-      { id: "tigerstar", why: "She helps destroy the tyranny he embodies — and bore his kind in Brokenstar." },
-      { id: "graystripe", why: "Open and good-humored against her guarded, guilt-laden gruffness." },
-      { id: "mapleshade", why: "Both wronged mothers, but Yellowfang turns to healing where Mapleshade turns to murder." }
+      { id: "tigerstar", why: "She helps destroy the kind of tyranny he stands for. In Brokenstar, she also gave birth to a tyrant like him." },
+      { id: "graystripe", why: "He is open and good-humored. She is guarded, gruff, and weighed down by guilt." },
+      { id: "mapleshade", why: "Both are wronged mothers. Yellowfang turns to healing, and Mapleshade turns to murder." }
     ],
     quotes: [
-      { quote: "I gave life to the cruelest cat the forest has ever known — and I must be the one to stop him.", context: "The tragic secret at the heart of her character." }
+      { quote: "He's our son now, is he? I have never been allowed to be his mother!", context: "Yellowfang says this to Raggedstar in Yellowfang's Secret, shortly before Brokentail kills him." }
     ]
   },
   {
     id: "crookedstar", name: "Crookedstar", clan: "RiverClan", role: "Leader",
     era: "Crookedstar's Promise – The Prophecies Begin",
-    tagline: "The cursed leader whose greatness cost him everyone he loved.",
+    tagline: "The cursed leader whose greatness costs him everyone he loves.",
     ratings: [
-      { label: "Power", value: 4, why: "A long-reigning RiverClan leader with nine lives, though his 'power' is shadowed by the Dark Forest bargain that shaped his rise." },
-      { label: "Bravery", value: 4, why: "Endures a lifetime of engineered loss and finally defies Mapleshade, refusing her hold over him." },
-      { label: "Strength", value: 4, why: "Overcomes a shattered jaw and rejection to become a strong, capable warrior and leader." },
-      { label: "Leadership", value: 4, why: "Guides RiverClan with dedication for many seasons, earning his Clan's respect despite his private torment." },
-      { label: "Loyalty", value: 5, why: "Devoted to RiverClan above all — the loyalty Mapleshade exploits by taking everything else he loves." }
+      { label: "Power", value: 4, why: "He leads RiverClan for a long time and holds nine lives. But the Dark Forest bargain that shaped his rise casts a shadow over that power." },
+      { label: "Bravery", value: 4, why: "He endures a lifetime of losses that Mapleshade claims as her revenge. In the end he defies her and refuses her hold over him." },
+      { label: "Strength", value: 4, why: "He overcomes a shattered jaw and rejection to become a strong, capable warrior and leader." },
+      { label: "Leadership", value: 4, why: "He guides RiverClan with dedication for many seasons. He earns his Clan's respect despite his private torment." },
+      { label: "Loyalty", value: 5, why: "He is devoted to RiverClan above all. Mapleshade exploits that loyalty by taking everything else he loves." }
     ],
-    arc: "Rejected as a disfigured kit and seduced by the Dark Forest spirit Mapleshade with a promise of greatness, Crookedstar rises to lead RiverClan while a string of engineered deaths claims those he loves — until, late in life, he grasps the cruelty of the bargain, defies Mapleshade, and dies reunited in StarClan with the loved ones his promise had cost him.",
-    strengths: "Resilience, devotion, perseverance, and an eventual, hard-won moral clarity.",
-    weaknesses: "His hunger for worth after rejection makes him prey to manipulation; he carries crushing, isolating guilt.",
-    fears: "That he is worthless and unloved; that his ambition has doomed everyone he cares for.",
+    arc: "Crookedstar is rejected as a disfigured kit. The Dark Forest spirit Mapleshade offers him greatness, and he promises to put his Clan above everything else. As a young warrior he learns what she is and breaks with her. He rises to lead RiverClan while the cats he loves die, and Mapleshade claims each loss as her revenge. After Silverstream dies, he tells Mapleshade she has lost. He dies of greencough and joins his family in StarClan.",
+    strengths: "Resilience, devotion, perseverance, and a moral clarity he wins late and at great cost.",
+    weaknesses: "After his rejection he hungers to feel worthy, and that hunger makes him easy to manipulate. He carries crushing guilt that isolates him.",
+    fears: "He fears that he is worthless and unloved. He fears that his ambition has doomed everyone he cares for.",
     studyQuestions: [
-      "Crookedstar's success is revealed to be a curse. How does the saga reframe achievement as potentially tragic?",
-      "How does Mapleshade exploit his rejection and hunger for worth — and what does that reveal about how evil works in the series?",
+      "Crookedstar's success turns out to be a curse. How does the saga show that achievement can be tragic?",
+      "Mapleshade exploits Crookedstar's rejection and his hunger to feel worthy. What does that reveal about how evil works in the series?",
       "Is Crookedstar's late defiance of Mapleshade a true redemption? Why or why not?"
     ],
-    famous: { name: "Doctor Faustus (Marlowe)", why: "A figure who trades, in effect, everything he loves for promised greatness, and reckons too late with the ruinous cost of the bargain." },
+    famous: { name: "Doctor Faustus (Marlowe)", why: "Faustus trades, in effect, everything he loves for a promise of greatness. He reckons with the ruinous cost of the bargain too late." },
     mostSimilar: [
-      { id: "bluestar", why: "A devoted leader whose life is defined by devastating personal loss endured for the Clan." },
-      { id: "firestar", why: "A tragic-noble leader of deep loyalty who suffers greatly in his Clan's service." },
-      { id: "yellowfang", why: "Both are shaped by loss and by the manipulations of darkness around them." }
+      { id: "bluestar", why: "She is a devoted leader who endures devastating personal loss for the Clan, and that loss defines her life." },
+      { id: "firestar", why: "He is another noble, tragic leader of deep loyalty who suffers greatly while serving his Clan." },
+      { id: "yellowfang", why: "Loss shapes them both, and so do the manipulations of darkness around them." }
     ],
     leastSimilar: [
-      { id: "tigerstar", why: "Both are driven and capable, but Crookedstar's heart is for his Clan, not himself." },
-      { id: "mapleshade", why: "His tormentor — and his opposite: he resists the vengeance she embodies." },
-      { id: "graystripe", why: "Graystripe's light, lucky warmth against Crookedstar's cursed, guilt-ridden tragedy." }
+      { id: "tigerstar", why: "Both are driven and capable. But Crookedstar gives his heart to his Clan, not to himself." },
+      { id: "mapleshade", why: "She is his tormentor and his opposite. He resists the vengeance she lives for." },
+      { id: "graystripe", why: "Graystripe stays light and warm through his losses. Crookedstar is cursed, guilt-ridden, and tragic." }
     ],
     quotes: [
-      { quote: "I promised you greatness — I never promised it would not cost you everything you love.", context: "Mapleshade's cruel revelation of the bargain that shaped his life." }
+      { quote: "I still have the cats that I loved. I know they are watching over me. You have nothing. And no one.", context: "Crookedstar says this to Mapleshade in Crookedstar's Promise, after she tells him his punishment is complete." }
     ]
   },
   {
     id: "mapleshade", name: "Mapleshade", clan: "Dark Forest", role: "Villain (spirit)",
-    era: "Mapleshade's Vengeance – Omen of the Stars",
-    tagline: "Grief made monstrous — the patient architect of others' ruin.",
+    era: "Mapleshade's Vengeance – The Broken Code",
+    tagline: "Grief turned monstrous: the patient planner of other cats' ruin.",
     ratings: [
-      { label: "Power", value: 4, why: "One of the Dark Forest's most patient and effective manipulators, shaping the fates of cats across generations (Crookedstar above all)." },
-      { label: "Bravery", value: 3, why: "Fearless in her vengeance, though hers is the recklessness of a cat with nothing left to lose." },
-      { label: "Strength", value: 3, why: "A capable fighter in life and a dangerous spirit, but her true weapon is manipulation, not force." },
-      { label: "Leadership", value: 2, why: "Works through seduction and scheming rather than command; a corrupter, not a leader of others." },
-      { label: "Loyalty", value: 1, why: "Loyal only to her own grief and vengeance; she betrays and destroys without limit." }
+      { label: "Power", value: 4, why: "She is one of the most patient and effective manipulators in the Dark Forest. She shapes the fates of cats across generations, Crookedstar above all." },
+      { label: "Bravery", value: 3, why: "She is fearless in her vengeance. But it is the recklessness of a cat with nothing left to lose." },
+      { label: "Strength", value: 3, why: "She is a capable fighter in life and a dangerous spirit in death. Her true weapon is manipulation, not force." },
+      { label: "Leadership", value: 2, why: "She works through temptation and scheming, not command. She corrupts other cats; she does not lead them." },
+      { label: "Loyalty", value: 1, why: "She is loyal only to her own grief and vengeance. She betrays and destroys without limit." }
     ],
-    arc: "A ThunderClan warrior exiled for a forbidden love and broken by the drowning of her kits and her lover's betrayal, Mapleshade turns her grief to murderous vengeance, descends in death to the Dark Forest, and there festers into a patient evil that torments the living — most cruelly Crookedstar — for generations.",
-    strengths: "Patience, cunning, psychological insight into others' wounds, and relentless will.",
-    weaknesses: "Wholly consumed by grief and vengeance; incapable of healing or of seeing beyond her own wrong.",
-    fears: "That her suffering meant nothing; that she will be forgotten and her wrong go unavenged.",
+    arc: "Mapleshade is a ThunderClan warrior exiled for a forbidden love. The drowning of her kits and her lover's betrayal break her. She turns her grief to murderous vengeance. In death she descends to the Dark Forest. There she festers into a patient evil that torments the living for generations, Crookedstar most cruelly of all.",
+    strengths: "Patience, cunning, a relentless will, and a sharp sense of where other cats are wounded.",
+    weaknesses: "Grief and vengeance consume her completely. She cannot heal, and she cannot see beyond the wrong done to her.",
+    fears: "She fears that her suffering meant nothing. She fears that she will be forgotten and that the wrong done to her will go unavenged.",
     studyQuestions: [
-      "Mapleshade is a villain with a genuinely sympathetic origin. How does the saga balance pity and condemnation?",
-      "Compare Mapleshade and Bluestar — both lose their kits. Why does one turn to vengeance and the other to duty?",
-      "How does Mapleshade's manipulation of Crookedstar reveal the saga's vision of how evil exploits pain?"
+      "Mapleshade is a villain with a truly sympathetic origin. How does the saga balance pity for her with condemnation?",
+      "Mapleshade and Bluestar both lose their kits. Why does one turn to vengeance and the other to duty?",
+      "What does Mapleshade's manipulation of Crookedstar reveal about how evil exploits pain in the saga?"
     ],
-    famous: { name: "Medea (Euripides)", why: "A wronged, betrayed mother whose grief over the destruction of her family curdles into monstrous, all-consuming vengeance." },
+    famous: { name: "Medea (Euripides)", why: "Medea is a wronged, betrayed mother. Her grief over the destruction of her family sours into monstrous, all-consuming vengeance." },
     mostSimilar: [
-      { id: "tigerstar", why: "A fellow Dark Forest villain whose grievance becomes patient, murderous evil." },
-      { id: "yellowfang", why: "Both are wronged mothers who lose their kits — a dark mirror of the same wound." },
-      { id: "bluestar", why: "Both surrender or lose their kits to tragedy; their responses diverge utterly." }
+      { id: "tigerstar", why: "He is a fellow Dark Forest villain. His grievance also becomes patient, murderous evil." },
+      { id: "yellowfang", why: "Both are wronged mothers who lose their kits. Each is a dark mirror of the other's wound." },
+      { id: "bluestar", why: "Both give up or lose their kits to tragedy. They respond in completely different ways." }
     ],
     leastSimilar: [
-      { id: "firestar", why: "He turns pain into protection; she turns it into vengeance." },
-      { id: "graystripe", why: "His healing, lucky love against her ruinous, vengeful grief." },
-      { id: "sandstorm", why: "Grounded, loyal decency against consuming, destructive obsession." }
+      { id: "firestar", why: "He turns pain into protection. She turns it into vengeance." },
+      { id: "graystripe", why: "His love survives loss, and it heals. Her grief is vengeful, and it ruins." },
+      { id: "sandstorm", why: "Sandstorm is grounded, loyal, and decent. Mapleshade's obsession consumes and destroys." }
     ],
     quotes: [
-      { quote: "They took my kits, my love, and my Clan — so I will take everything from them, for as long as death allows.", context: "Her vow of vengeance, the origin of her long evil." }
+      { quote: "You have betrayed me and my kits. You will live to regret this day forever, ThunderClan, and that is a promise.", context: "Mapleshade says this in Mapleshade's Vengeance when ThunderClan exiles her and her kits." }
     ]
   }
 ];

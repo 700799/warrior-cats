@@ -681,3 +681,5 @@ body {
   .clan-grid { grid-template-columns: 1fr; gap: 0.1rem 0; }
   .clan-grid dt { margin-top: 0.4rem; }
 }
+
+.clan-quote-src { display: block; margin-top: 0.25rem; font-style: normal; font-size: 0.85rem; color: var(--ink-soft); }
