@@ -75,7 +75,7 @@ export const starlessClan = [
     timelineOrder: 44,
     publicationYear: 2022,
     povCharacter: "Nightheart, Frostpaw, Sunbeam (rotating)",
-    locationKey: "lake-skyclan",
+    locationKey: "lake-riverclan",
     accentColor: "#5c83c7",
     type: "main",
     analysis: {
